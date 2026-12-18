@@ -1,0 +1,4 @@
+interface:
+  display_name: "商品视觉艺术指导"
+  short_description: "依据既定交接稿选择图文结构，区分信息密度并评审商品图与系列视觉"
+  default_prompt: "使用 $commerce-art-direction 根据已确认的内容设计商品画板，比较不同阅读路径并复查实际成图。"

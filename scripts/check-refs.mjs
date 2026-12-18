@@ -60,7 +60,7 @@ const hasHig = higFiles.length > 10;
 // The plugin ships no scripts, so its copy has no scripts/ folder.
 const hasScripts = await exists(path.join(root, 'scripts'));
 const problems = [];
-const skipped = optional.filter((_, i) => !present[i]).map((p) => `${path.relative(root, p)} (ausente nesta pasta)`);
+const skipped = optional.filter((_, i) => !present[i]).map((p) => `${path.relative(root, p).split(path.sep).join('/')} (ausente nesta pasta)`);
 let pathCount = 0;
 let citationCount = 0;
 

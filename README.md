@@ -1,5 +1,7 @@
 # Apple Design Skill
 
+This fork adds [Commerce Art Direction](commerce-art-direction/SKILL.md), a standalone companion for commercial product imagery. It adapts the visual craft lens to static artwork, with separate approaches to editorial photography, technical diagrams and dense product information. Choose the commerce-art-direction directory for artwork or the original root skill for interface reviews. The upstream plugin remains independently usable.
+
 An AI design reviewer grounded in Apple's Human Interface Guidelines, packaged as an agent skill.
 It audits and improves mobile and desktop UI, including layouts for the two-display iPhone Duo,
 against 123 HIG pages pulled straight from developer.apple.com, translates Apple's vocabulary for
